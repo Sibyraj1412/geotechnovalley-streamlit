@@ -24,6 +24,7 @@ Then open `http://localhost:8501`.
 - `app_pages/` — website pages
 - `.streamlit/config.toml` — dark GEOTechnoValley theme
 - `requirements.txt` — Python dependencies
+- `docs/GEOTechnoValley_App_Study_Guide.md` — purpose, page guide, technical format, limitations, and publishing workflow
 
 ## Content updates
 
